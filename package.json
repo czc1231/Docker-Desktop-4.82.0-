@@ -1,0 +1,17 @@
+{
+  "name": "docker-desktop-zh-script",
+  "version": "1.0.0",
+  "description": "从用户本机安装的 Docker Desktop 官方文件生成中文前端",
+  "license": "GPL-3.0-only",
+  "private": false,
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "python -m pytest -q test/test.py test/test_processor.py",
+    "audit:deps": "npm audit --omit=dev --registry=https://registry.npmjs.org"
+  },
+  "dependencies": {
+    "asar": "3.2.0"
+  }
+}
